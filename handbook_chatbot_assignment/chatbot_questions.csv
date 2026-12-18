@@ -1,0 +1,11 @@
+id,question,answerable,expected_keyword
+1,What is the annual tuition fee for Class 12 students?,True,"54,000"
+2,What are the start and end timings for the Morning Batch?,True,6:45
+3,What minimum monthly attendance percentage is required?,True,85
+4,How many marks does the monthly cumulative examination carry?,True,180
+5,What are the dates for the Diwali festival break?,True,November 6
+6,What percentage tuition refund is given for withdrawals between Day 8 and Day 21?,True,50
+7,In which rooms are the doubt-clearing clinics held?,True,204
+8,What is the hostel accommodation fee per semester?,False,
+9,Who is the current principal of Meridian Science Academy?,False,
+10,Does the academy provide a school bus route to Satellite Road?,False,
